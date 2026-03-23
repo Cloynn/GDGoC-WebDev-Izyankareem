@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Event Registration</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Tech Event 2026</h1>
+            <p>Daftar sekarang untuk mengikuti event kami!</p>
+        </header>
+
+        <div class="container">
+            <div class="card">
+                <h2>Deskripsi Event</h2>
+                <p>
+                    Event ini membahas teknologi terbaru seperti AI, Web
+                    Development, dan Startup.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Form Registrasi</h2>
+                <input type="text" id="name" placeholder="Nama" />
+                <input type="email" id="email" placeholder="Email" />
+                <button onclick="register()">Daftar</button>
+            </div>
+            
+            <div class="card">
+                <h2>Daftar Peserta</h2>
+                <ul id="participantList"></ul>
+            </div>
+        </div>
+
+
+        <footer>
+            <p>2026 Tech Event</p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
